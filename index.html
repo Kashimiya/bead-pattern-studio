@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#163e37">
+  <title>拼豆作品库 · 拼豆工坊</title>
+  <link rel="icon" href="gallery/workshop.ico" type="image/x-icon">
+  <link rel="stylesheet" href="gallery/style.css">
+  <script defer src="gallery/catalog.js"></script>
+  <script defer src="gallery/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#works">跳到图纸</a>
+  <header class="mast wrap">
+    <a class="identity" href="index.html" aria-label="拼豆工坊首页"><span class="brand-mark" aria-hidden="true"></span><strong>拼豆工坊</strong></a>
+    <nav class="tabs" aria-label="图纸范围">
+      <button id="current-tab" type="button" aria-pressed="true">作品库</button>
+      <button id="history-tab" type="button" aria-pressed="false">历史版本</button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="banner" aria-labelledby="gallery-title">
+      <div class="intro">
+        <h1 id="gallery-title">拼豆作品库</h1>
+        <p id="collection-stats">MARD 221 色板</p>
+        <form id="search-form" role="search">
+          <span class="icon-search" aria-hidden="true"></span>
+          <label class="sr" for="query">搜索图纸</label>
+          <input id="query" type="search" placeholder="搜索角色、系列或图纸名" autocomplete="off">
+          <kbd aria-hidden="true">/</kbd>
+        </form>
+      </div>
+      <div class="feature" id="featured" role="group" aria-label="DJMAX《thinking!》三人图纸"></div>
+    </section>
+    <section id="works" class="works" aria-labelledby="result-title" tabindex="-1">
+      <div class="shelf-head">
+        <div class="shelf-title"><h2 id="result-title">全部作品</h2><span id="result-count" aria-live="polite"></span></div>
+        <div class="filters">
+          <label class="filter"><span class="sr">系列</span><select id="series"><option value="">全部系列</option></select></label>
+          <label class="filter"><span class="sr">格数</span><select id="size"><option value="">全部格数</option></select></label>
+          <label class="filter"><span class="sr">排序</span><select id="sort"><option value="recent">最近更新</option><option value="beads">用豆从少到多</option><option value="colors">用色从少到多</option><option value="name">按名称</option></select></label>
+          <button type="button" id="reset" class="reset" hidden>清除筛选</button>
+        </div>
+      </div>
+      <div id="grid" class="cards"></div>
+      <div id="empty" class="empty" hidden><h3>没有找到匹配的图纸</h3><button type="button" id="empty-reset">清除筛选</button> <button type="button" id="empty-scope" hidden></button></div>
+      <noscript>请启用浏览器的 JavaScript，即可搜索和浏览作品库。</noscript>
+    </section>
+  </main>
+  <footer class="wrap credits">
+    <details><summary>图纸来源与许可</summary>
+      <p>捧花小猫为工坊原创。人物、MV、商品插画和插件形象的权利归各自权利人。角色图纸为拼豆改编，作品入库不代表取得再分发或商用授权。</p>
+      <p>《想成为怪兽》由 Sakuzyo 创作、初音未来演唱，《邪剑》由 DJ Myosuke 创作，两部 MV 均由 からめる 制作。
+        <a href="https://www.youtube.com/watch?v=TbakFPc4ZTw">观看《想成为怪兽》</a> ·
+        <a href="https://www.youtube.com/watch?v=eM9A8ixRDlQ">观看《邪剑》</a> ·
+        <a href="https://dadalife.com/sausage-fattener/">Dada Life 插件官网</a></p>
+      <p>色板采用 HansBug 整理的 MARD 221 社区参考色值，实物以色卡为准。
+        <a href="skills/bead-patterns/assets/palettes/LICENSE-HansBug.txt">色板许可</a> · <a href="LICENSE">原创代码许可</a></p>
+    </details>
+  </footer>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="dialog-frame">
+      <button type="button" class="close" id="close" aria-label="关闭详情"><span aria-hidden="true">×</span></button>
+      <div class="detail-body">
+        <div class="detail-art" id="detail-art"></div>
+        <div class="detail-info">
+          <div class="eyebrow" id="detail-series"></div>
+          <h2 id="detail-title"></h2>
+          <p class="detail-state" id="detail-state"></p>
+          <dl class="numbers" id="detail-numbers"></dl>
+          <h3>用豆清单</h3><ul class="materials" id="materials"></ul>
+          <div class="actions"><a id="download" class="download primary">下载高清 PNG</a><a id="original" class="chart-link" target="_blank" rel="noopener">打开图纸原图</a><a id="prior-download" class="chart-link" hidden></a></div>
+          <p id="download-error" role="status" hidden>离线下载文件未能读取。可以先打开图纸原图并另存，或将作品库完整解压后再试。</p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

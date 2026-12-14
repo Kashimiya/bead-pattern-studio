@@ -1,0 +1,66 @@
+{
+  "schema": "bead-preferences/v1",
+  "confirmed": {
+    "brand": "MARD",
+    "palette_id": "mard-221-community",
+    "palette_version": "1.0.0",
+    "output": "high-resolution-png",
+    "square_grid": true,
+    "major_grid_interval": 5,
+    "chart_readability": {
+      "rule": "EXPORT-02",
+      "major_grid": "每五格用深色主线加浅色边。整块铺满颜色时也要一眼看出分区。",
+      "legend": "先列用量最多的豆子，同量按色号字母及数字排列。"
+    },
+    "no_detached_beads": true,
+    "fusing_review": {
+      "rule": "FUSE-01",
+      "preference": "画稿时同时检查熔后是否还能看清耳缝、发梢与衣袖。用户在板上手改的格子要回录到可下载图纸。",
+      "scope": "按各部位的造型决定留空或实心隔色。H1 是本次 Doroc 的实际选择。"
+    },
+    "small_chibi_faces": {
+      "rule": "DETAIL-03",
+      "scope": "小尺寸 Q 版人物",
+      "preference": "喜欢大头里露出一张小脸。按人物发型和眼睛的实际占格，复核脸宽、脸颊和刘海下的留白。",
+      "portrait_outline": {
+        "preference": "小头像一般用发色与肤色交界来画刘海、两颊，脸部的深色轮廓留在下巴。",
+        "scope_note": "遇到按参考图描线的动作款，以该图确认的脸线为准。"
+      },
+      "whole_figure_reference": {
+        "preference": "普通脸小人要把主发冠、两侧头发、露脸和衣身放在一起看。比对比例时优先采用用户给的原始初音、GUMI 等图纸。Kobaryo 的钥匙扣半身像可参考面部，旧站姿头偏大。",
+        "scope": "正面普通脸小图与本次站姿系列"
+      },
+      "kobaryo_standing": {
+        "scope": "Kobaryo 正面站姿系列",
+        "mouth": false,
+        "eye_position": "此次站姿按截图所示第八版原位保留双眼与镜缘。",
+        "matrix_base_collection": "kobaryo-chibi-v8"
+      },
+      "paired_structure": {
+        "rule": "STYLE-04",
+        "scope": "小幅正面人物，尤其有描边的款式。",
+        "preference": "自然成对的部件尽量保持相同的高度、宽度与轮廓走向。按 STYLE-03 分别核对两侧描边收口，使外形好认，也方便数豆。",
+        "exceptions": "特殊发型、单边配件、表情、动作、固有色和光影保留原有差别。"
+      }
+    },
+    "scoped_revisions": {
+      "rule": "REV-01"
+    },
+    "photo_orientation": {
+      "default": "斜拍的实物照片先把每个主体分别摆正，再转成方格图纸。",
+      "review": "人物按双眼和衣摆等可辨认的横向部位交叉核对，在最终格纸上再看一次。用户标出的方向优先，有意歪头或倾身的动作按原设计保留。"
+    },
+    "outline_closure": {
+      "approach": "case-by-case",
+      "outlined": "有描边处尽量封口，按具体造型、部位和参考图判断。",
+      "borderless": "无描边图纸按其色块轮廓处理。",
+      "craft_note": "封口一般有助于烫后效果，实际效果也取决于熨烫手法和操作者水平。"
+    }
+  },
+  "example_only": {
+    "size": 40,
+    "outline": "dark",
+    "max_colors": 8
+  },
+  "notes": "40格、描边、最多8色仅为第一次试作的选择；不自动套用到用户以后的所有作品。"
+}

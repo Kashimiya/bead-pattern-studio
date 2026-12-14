@@ -1,0 +1,23 @@
+# 第三方资料
+
+本仓库的原创代码、说明、模板与「捧花小猫」示例采用根目录 MIT 许可。
+
+MARD 221 数字参考色值整理自 [HansBug/pindou-color-data](https://github.com/HansBug/pindou-color-data)，固定提交 `178dafbc9e77d3de556550dbd058270200129186` 下的 `mard-221-github/colors.json`。该数据采用 MIT Data 许可，Copyright (c) 2026 HansBug；完整原文随附在 [LICENSE-HansBug.txt](skills/bead-patterns/assets/palettes/LICENSE-HansBug.txt)。原始文件 SHA-256：`3ac64dc4b15f52e97f849d0e2288bc60a2ed0634267ecbfd4b1e4d4cfd5a1242`。
+
+本仓库转为统一字段，未混入其他站点色值。其上游为 abearxiong/get-colors-from-beans 的公开资料。该数据不是 MARD 官方实测标准；品牌名仅用于识别适用色号，不表示品牌背书。
+
+研究使用的社媒图纸仅记录链接与版式观察，未收入图像、复刻矩阵或再分发他人图纸。未来加入第三方图纸或用户参考原图时，应分别记录来源、作者与可用范围，不能自动套用本仓库 MIT 许可。
+
+《抱被酣睡》、Kobaryo 换装、Doroc 与 Kobaryo 钥匙扣、USAO 与 Joe Fight 头像均为插图、角色或商品照片的拼豆改编。原始图片、人物形象与美术权利归各自权利人。HiTNEX 的歌曲使用指南仅涉及歌曲。
+
+《邪剑》里的Doroc 拼豆图纸参考了用户提供的五幅 MV 截图。官方视频由 HARDCORE TANO*C 发布，作曲为 DJ Myosuke，插画、平面设计和视频制作为 からめる。正面持剑款重新编排了人物姿势。角色形象、MV 画面以及以它们为基础的图纸保留相应权利人的权利。[官方 MV](https://www.youtube.com/watch?v=eM9A8ixRDlQ)
+
+《大香肠饱和器》依据 Dada Life 的 Sausage Fattener 插件形象制作，单体版取用怒脸香肠。名称、角色与插件美术的权利归相应权利人。[插件官网](https://dadalife.com/sausage-fattener/)
+
+《想成为怪兽》系列参考 Sakuzyo 创作、初音未来演唱、からめる 制作的 MV。角色与原作画面的权利归各自权利人。[官方 MV](https://www.youtube.com/watch?v=TbakFPc4ZTw)
+
+DJMAX 光标人物系列取自用户提供的 13 套光标。角色与光标美术的权利归相应权利人，相关图纸不适用本仓库的代码 MIT 许可。
+
+DJMAX《thinking!》图纸参考了 Parang 的歌曲 MV 和用户提供的六张截图。原画署名 LUXEL，动效署名 MoDEKU。角色与原作美术权利归相应权利人，这组拼豆改编不适用仓库代码的 MIT 许可。[观看该 MV](https://www.bilibili.com/video/BV1baNdzqEsB/)
+
+DJMAX《Ladymade Star》四款图纸参考 ESTi 的[歌曲 MV](https://www.bilibili.com/video/BV1ijtD6rENX/)及封面。所有第三方角色及美术相关改编均不适用代码的 MIT 许可。

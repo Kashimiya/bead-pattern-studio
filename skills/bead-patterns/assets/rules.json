@@ -1,0 +1,30 @@
+{
+  "schema": "bead-rules/v1",
+  "profiles": {
+    "easy": {"max_colors": 8, "description": "入门、轮廓与大色块优先"},
+    "standard": {"max_colors": 12, "description": "日常人物和中等细节"},
+    "detailed": {"max_colors": 20, "description": "明确接受较高难度时使用"}
+  },
+  "rules": [
+    {"id":"PHOTO-01","severity":"manual","check":"photo_orientation_review","description":"斜拍实物先逐件摆正再转格。用用户标线、双眼、衣摆等位置在成品上复核朝向，保留原设计中的动作。","configurable":true},
+    {"id":"GRID-01","severity":"error","check":"square","description":"恰好 n 行、每行 n 格，格数为正整数；每格只放一个色号或 null。","configurable":false},
+    {"id":"COLOR-01","severity":"error","check":"known_codes","description":"每个非空色号均属于选定且固定版本的色板；不编造色号。","configurable":false},
+    {"id":"COLOR-02","severity":"error","check":"color_budget","description":"实际使用色号数不超过本次约定上限；允许用户明确调整。","configurable":true},
+    {"id":"COLOR-03","severity":"warning","check":"rare_colors","threshold":3,"description":"少于3粒的色号提示人工复核；眼睛、高光等有效细节允许保留。","configurable":true},
+    {"id":"STRUCT-01","severity":"error","check":"four_connected","description":"单件成品的全部非空格必须上下左右四邻接连通；仅角相触不算连接。独立多件需明确声明。","configurable":true},
+    {"id":"STRUCT-02","severity":"warning","check":"articulation_points","description":"移除一粒就会使主体断开的连接点列为细桥，人工判断加宽或保留；不是实物强度保证。","configurable":true},
+    {"id":"FUSE-01","severity":"manual","check":"fused_separation_review","description":"核对熔后仍须看清的耳缝、发梢与衣身边界。标出应留空的外形缺口和需实际放豆的内部分隔。回录手改实物时优先依据未烫板照或用户标注，烫宽的色边本身不足以改变占格。","configurable":true},
+    {"id":"DETAIL-01","severity":"warning","check":"same_color_singletons","description":"单颗异色点提示复核而不自动删除。物理孤豆与颜色孤点必须分开判断。","configurable":true},
+    {"id":"DETAIL-02","severity":"manual","check":"facial_feature_colors","description":"核对鼻头、口腔、牙齿及高光的色块用途。张开嘴的口腔通常优先浅粉或肉色，结合角色、表情与参考风格判断。","configurable":true},
+    {"id":"DETAIL-03","severity":"manual","check":"chibi_face_proportions","description":"用同风格原图分别量主发冠、含马尾的头宽、眼睛处的脸宽，以及刘海到眼缘的空隙。全身图另量下巴到鞋底。新旧稿按相同格距查看，再缩小检查眼神和嘴形。","configurable":true},
+    {"id":"STYLE-01","severity":"manual","check":"outline","description":"支持 dark 和 none；描边计入用量与用色数。已有描边不重复添加，参考图模式以参考图为准。","configurable":true},
+    {"id":"STYLE-02","severity":"manual","check":"no_dither","description":"默认关闭抖动；先简化成连续色块，合并相近色，不用照片噪点换取表面还原度。","configurable":true},
+    {"id":"STYLE-03","severity":"manual","check":"outline_closure_review","description":"结合描边风格和部位复核封口，有描边处优先检查收口，按造型或参考图决定是否补齐。无描边图纸按色块轮廓处理。封口通常有助于控制烫后边缘和溢色，实际效果还取决于烫制手法和熟练度。","configurable":true},
+    {"id":"STYLE-04","severity":"manual","check":"front_paired_structure_review","description":"小正面人物按中线对看本应成对部件的外廓、高度与转折。有描边处另按 STYLE-03 检查两侧收口。保留有意的造型、动作、固有色和明暗差异。","configurable":true},
+    {"id":"REF-01","severity":"error","check":"reference_contract","description":"参考模式检查画布、不可改区域的占格及锁定格色号。五官坐标、头身比、动作仍需人工核对。","configurable":true},
+    {"id":"REV-01","severity":"error","check":"lock_outside_colors","description":"修改范围明确时，只编辑用户点名的部位。以指定底稿为参照，逐格核对可改区之外的色号与空格。","configurable":false},
+    {"id":"EXPORT-01","severity":"error","check":"count_conservation","description":"各色数量之和等于非空格数，空格与白豆分开，图例由最终矩阵直接统计。","configurable":false},
+    {"id":"EXPORT-02","severity":"manual","check":"visual_review","description":"每五格的深色粗线带浅色边，在全铺深色、浅色和交界处都可循线数格。四边有刻度和行列号。底部清单按粒数降序，同量按色号自然排序。逐格文字、图例和总数均须完整可读。","configurable":false},
+    {"id":"ARCHIVE-01","severity":"manual","check":"history","description":"保留最终矩阵、参数、色板版本、校验、来源和用户反馈；未获认可的试作不当作偏好。","configurable":false}
+  ]
+}

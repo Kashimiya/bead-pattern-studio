@@ -1,0 +1,98 @@
+# 拼豆图纸工坊 · Bead Pattern Studio
+
+[下载完整作品库](https://github.com/Kashimiya/bead-pattern-studio/archive/refs/heads/main.zip) 后解压，双击根目录的 `index.html`。离线即可按角色、系列和格数搜索，查看 MARD 色号用量并下载高清 PNG。
+
+## 图纸目录
+
+共 43 款定稿和 1 款工坊示例。点下方作品名可直接查看图纸。每张图的格内标有色号，五格一条粗线。空格不放豆，白色 H2 计入用量。打印前请核对底板钉距。
+
+### DJMAX · Ladymade Star
+
+- [蓝紫帽 · 披肩淡紫长裙](library/finished/djmax-ladymade-star-cover-right-40-v6/pattern.png)　40×40 · 14 色 · 674 粒
+- [花袖 · 墨黑旗袍 · 右马尾](library/finished/djmax-ladymade-star-qipao-right-40-v6/pattern.png)　40×40 · 12 色 · 572 粒
+- [花袖 · 紫色旗袍 · 左马尾](library/finished/djmax-ladymade-star-qipao-left-40-v6/pattern.png)　40×40 · 12 色 · 572 粒
+- [白帽 · 灰白露肩长裙](library/finished/djmax-ladymade-star-cover-left-40-v7/pattern.png)　40×40 · 14 色 · 656 粒
+
+### DJMAX · thinking!
+
+- [PLAY · 皇冠发夹](library/finished/djmax-thinking-play-front-40-v4/pattern.png)　40×40 · 14 色 · 462 粒
+- [CLEAR · 鞋底封口](library/finished/djmax-thinking-clear-front-40-v7/pattern.png)　40×40 · 14 色 · 630 粒
+- [FAIL · 并脚与白色隔豆](library/finished/djmax-thinking-fail-front-40-v8/pattern.png)　40×40 · 15 色 · 552 粒
+
+### DJMAX 光标
+
+- [DJMAX · CLEAR](library/finished/djmax-cursor-clear-40-v1/pattern.png)　40×40 · 12 色 · 508 粒
+- [DJMAX · DELU](library/finished/djmax-cursor-delu-40-v1/pattern.png)　40×40 · 10 色 · 580 粒
+- [DJMAX · DIEIN](library/finished/djmax-cursor-diein-40-v1/pattern.png)　40×40 · 11 色 · 587 粒
+- [DJMAX · DIEINTOWER](library/finished/djmax-cursor-dieintower-40-v1/pattern.png)　40×40 · 13 色 · 606 粒
+- [DJMAX · FAIL](library/finished/djmax-cursor-fail-40-v1/pattern.png)　40×40 · 10 色 · 491 粒
+- [DJMAX · JORMUNGANDR](library/finished/djmax-cursor-jormungandr-40-v1/pattern.png)　40×40 · 14 色 · 512 粒
+- [DJMAX · KOHIODOSHI](library/finished/djmax-cursor-kohiodoshi-40-v1/pattern.png)　40×40 · 11 色 · 401 粒
+- [DJMAX · LENA](library/finished/djmax-cursor-lena-40-v1/pattern.png)　40×40 · 9 色 · 442 粒
+- [DJMAX · PIYO](library/finished/djmax-cursor-piyo-40-v1/pattern.png)　40×40 · 5 色 · 87 粒
+- [DJMAX · PLAY](library/finished/djmax-cursor-play-40-v1/pattern.png)　40×40 · 12 色 · 328 粒
+- [DJMAX · SERVER](library/finished/djmax-cursor-server-40-v1/pattern.png)　40×40 · 13 色 · 363 粒
+- [DJMAX · SUI](library/finished/djmax-cursor-sui-40-v1/pattern.png)　40×40 · 12 色 · 400 粒
+- [DJMAX · TYPOS](library/finished/djmax-cursor-typos-40-v1/pattern.png)　40×40 · 13 色 · 428 粒
+
+### Kobaryo 换装
+
+- [Kobaryo · 经典扎染 · 无描边](library/finished/kobaryo-32-classic-borderless-glasses-v8/pattern.png)　32×32 · 12 色 · 470 粒
+- [Kobaryo · 经典扎染 · 有描边](library/finished/kobaryo-32-classic-outline-glasses-v8/pattern.png)　32×32 · 12 色 · 548 粒
+- [Kobaryo · 紫色水手服 · 无描边](library/finished/kobaryo-32-sailor-borderless-glasses-v8/pattern.png)　32×32 · 12 色 · 470 粒
+- [Kobaryo · 紫色水手服 · 有描边](library/finished/kobaryo-32-sailor-outline-glasses-v8/pattern.png)　32×32 · 12 色 · 548 粒
+- [Kobaryo · 经典扎染 · 无描边](library/finished/kobaryo-40-classic-borderless-glasses-v8/pattern.png)　40×40 · 12 色 · 681 粒
+- [Kobaryo · 经典扎染 · 有描边](library/finished/kobaryo-40-classic-outline-glasses-v8/pattern.png)　40×40 · 12 色 · 775 粒
+- [Kobaryo · 紫色水手服 · 无描边](library/finished/kobaryo-40-sailor-borderless-glasses-v8/pattern.png)　40×40 · 12 色 · 681 粒
+- [Kobaryo · 紫色水手服 · 有描边](library/finished/kobaryo-40-sailor-outline-glasses-v8/pattern.png)　40×40 · 12 色 · 775 粒
+
+### 双人钥匙扣
+
+- [Doroc · 红线围巾半身像](library/finished/doroc-keychain-portrait-40-v12/pattern.png)　40×40 · 12 色 · 875 粒
+- [Kobaryo · 钥匙扣半身像 · 实拼回录](library/finished/kobaryo-keychain-portrait-40-v11/pattern.png)　40×40 · 13 色 · 746 粒
+
+### 小动物
+
+- [抱被酣睡](library/finished/sleepy-animal-60-v1/pattern.png)　60×60 · 9 色 · 3,600 粒
+- [捧花小猫](library/finished/bouquet-cat-40-v3/pattern.png)　40×40 · 7 色 · 777 粒 · 工坊示例
+
+### 想成为怪兽
+
+- [绿色怪兽头像](library/finished/miku-kaiju-monster-head-32-v1/pattern.png)　32×32 · 3 色 · 465 粒
+- [长臂怪兽](library/finished/miku-kaiju-long-armed-monster-40-v2/pattern.png)　40×40 · 3 色 · 479 粒
+- [喷射激光](library/finished/miku-kaiju-laser-60-dot-v4/pattern.png)　60×60 · 6 色 · 852 粒
+- [举拳行走](library/finished/miku-kaiju-fists-march-52-dot-v5/pattern.png)　52×52 · 11 色 · 836 粒
+
+### 邪剑
+
+- [Doroc · 呆脸小头像](library/finished/doroc-jaken-avatar-32-v7/pattern.png)　32×32 · 7 色 · 682 粒
+- [Doroc · 双拳欢呼](library/finished/doroc-jaken-cheering-40-v6/pattern.png)　40×40 · 7 色 · 1,044 粒
+- [Doroc · 正面持邪剑](library/finished/doroc-jaken-front-sword-52-v10/pattern.png)　52×52 · 9 色 · 1,213 粒
+- [Doroc · 邪剑与火箭筒 · 实拼修订](library/finished/doroc-jaken-dual-props-60-v4/pattern.png)　60×60 · 14 色 · 1,205 粒
+
+### 音乐人头像
+
+- [USAO · 红帽粉兔](library/finished/usao-pink-rabbit-40-v1/pattern.png)　40×40 · 6 色 · 566 粒
+- [Joe Fight · 失真肖像](library/finished/joe-fight-portrait-60-v1/pattern.png)　60×60 · 3 色 · 2,284 粒
+- [Joe Fight · Q 版头像](library/finished/joe-fight-chibi-32-v2/pattern.png)　32×32 · 3 色 · 665 粒
+
+### 音乐插件
+
+- [大香肠饱和器 · 怒脸香肠](library/finished/sausage-fattener-48-v2/pattern.png)　48×48 · 7 色 · 640 粒
+
+## 制作新图纸
+
+[bead-patterns 技能](skills/bead-patterns/SKILL.md) 支持图片转换、参考图纸和文字共创。浏览作品无需安装依赖。制作图纸需 Python 和中文字体，详见[操作说明](skills/bead-patterns/references/commands.md)。
+
+```powershell
+python -m pip install -r requirements.txt
+.\install-skill.ps1
+.\install-gallery-shortcut.ps1
+```
+
+- `work/` 保存草稿和本地工作索引，`private-inputs/` 保存私人参考。两者均由 Git 忽略。
+- `library/finished/<id>/` 每款保留 `pattern.json` 色号矩阵、`pattern.png` 高清图纸和 `preview.png` 预览。
+- `library/index.json` 只收定稿和工坊示例。确认新作后用 `record --feedback accepted` 归档。替换旧版时将旧文件移到 `work/` 并移除对应索引条目。
+- `gallery/` 包含前端资源和离线下载数据。手工更新索引后运行 `python skills/bead-patterns/scripts/build_gallery.py`，只提交当前目录引用的离线数据。
+
+代码许可见 [MIT](LICENSE)。色板、角色和改编作品的权利说明见[第三方资料](THIRD_PARTY_NOTICES.md)。
