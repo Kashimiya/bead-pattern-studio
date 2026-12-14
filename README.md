@@ -1,5 +1,7 @@
 # 拼豆图纸工坊 · Bead Pattern Studio
 
+**[在线打开拼豆作品库](https://kashimiya.github.io/bead-pattern-studio/)** · 支持手机和电脑。点击「下载图纸」保存高清 PNG。手机浏览器若不支持直接下载，可在详情页打开原图，长按保存。
+
 [下载完整作品库](https://github.com/Kashimiya/bead-pattern-studio/archive/refs/heads/main.zip) 后解压，双击根目录的 `index.html`。离线即可按角色、系列和格数搜索，查看 MARD 色号用量并下载高清 PNG。
 
 ## 图纸目录

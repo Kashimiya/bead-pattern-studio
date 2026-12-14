@@ -147,4 +147,23 @@ body:has(dialog[open]) { overflow: hidden; }
   .card-footer { justify-content: flex-start; }
   select { font-size: .86rem; padding-left: 8px; }
 }
+.actions { margin: 14px 0 18px; }
+.save-tip { display: none; }
+@media (pointer: coarse), (max-width: 700px) {
+  .download, .close, .filter select { min-height: 44px; }
+  .close { width: 44px; }
+  .chart-link { display: inline-flex; align-items: center; min-height: 44px; }
+  .actions { gap: 4px 12px; margin-bottom: 4px; }
+  .save-tip { display: block; font-size: .82rem; color: var(--muted); margin: 0 0 18px; }
+}
+@media (max-width: 480px) {
+  .card-footer .download { width: 100%; }
+  .card-footer .swatches { display: none; }
+  .filter { min-width: 0; }
+  .filter select { padding-right: 22px; text-overflow: ellipsis; }
+  .detail-info { padding-inline: 16px; }
+}
+@media (max-width: 360px) {
+  .materials { grid-template-columns: 1fr; }
+}
 @media (prefers-reduced-motion: reduce) { *,*::before,*::after { transition-duration: 0s !important; } }
