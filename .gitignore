@@ -46,8 +46,8 @@ comparison.*
 # Public set sheets and the finished Kobaryo download
 !/library/sets/
 /library/sets/*
-!/library/sets/kobaryo-v14/
-/library/sets/kobaryo-v14/*
-!/library/sets/kobaryo-v14/lookbook.png
-!/library/sets/kobaryo-v14/materials.png
-!/library/sets/kobaryo-v14/kobaryo-v14.zip
+!/library/sets/kobaryo-v15/
+/library/sets/kobaryo-v15/*
+!/library/sets/kobaryo-v15/lookbook.png
+!/library/sets/kobaryo-v15/materials.png
+!/library/sets/kobaryo-v15/kobaryo-v15.zip
