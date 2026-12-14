@@ -6,7 +6,7 @@
 
 ## 图纸目录
 
-共 43 款定稿和 1 款工坊示例。点下方作品名可直接查看图纸。每张图的格内标有色号，五格一条粗线。空格不放豆，白色 H2 计入用量。打印前请核对底板钉距。
+共 39 款定稿和 1 款工坊示例。点下方作品名可直接查看图纸。每张图的格内标有色号，五格一条粗线。空格不放豆，白色 H2 计入用量。打印前请核对底板钉距。
 
 ### DJMAX · Ladymade Star
 
@@ -39,14 +39,14 @@
 
 ### Kobaryo 换装
 
-- [Kobaryo · 经典扎染 · 无描边](library/finished/kobaryo-32-classic-borderless-glasses-v8/pattern.png)　32×32 · 12 色 · 470 粒
-- [Kobaryo · 经典扎染 · 有描边](library/finished/kobaryo-32-classic-outline-glasses-v8/pattern.png)　32×32 · 12 色 · 548 粒
-- [Kobaryo · 紫色水手服 · 无描边](library/finished/kobaryo-32-sailor-borderless-glasses-v8/pattern.png)　32×32 · 12 色 · 470 粒
-- [Kobaryo · 紫色水手服 · 有描边](library/finished/kobaryo-32-sailor-outline-glasses-v8/pattern.png)　32×32 · 12 色 · 548 粒
-- [Kobaryo · 经典扎染 · 无描边](library/finished/kobaryo-40-classic-borderless-glasses-v8/pattern.png)　40×40 · 12 色 · 681 粒
-- [Kobaryo · 经典扎染 · 有描边](library/finished/kobaryo-40-classic-outline-glasses-v8/pattern.png)　40×40 · 12 色 · 775 粒
-- [Kobaryo · 紫色水手服 · 无描边](library/finished/kobaryo-40-sailor-borderless-glasses-v8/pattern.png)　40×40 · 12 色 · 681 粒
-- [Kobaryo · 紫色水手服 · 有描边](library/finished/kobaryo-40-sailor-outline-glasses-v8/pattern.png)　40×40 · 12 色 · 775 粒
+[在线浏览](https://kashimiya.github.io/bead-pattern-studio/#series=Kobaryo+%E6%8D%A2%E8%A3%85) · [下载四张高清图纸及备豆清单](https://kashimiya.github.io/bead-pattern-studio/library/sets/kobaryo-v13/kobaryo-v13.zip) · [查看合拼用量](library/sets/kobaryo-v13/materials.png)
+
+![Kobaryo 两套衣装的正面拼豆图鉴](library/sets/kobaryo-v13/lookbook.png)
+
+- [Kobaryo · 紫色水手服 · 描边](library/finished/kobaryo-40-sailor-outline-glasses-v13/pattern.png)　40×40 · 14 色 · 715 粒
+- [Kobaryo · 经典扎染 · 描边](library/finished/kobaryo-40-classic-outline-glasses-v13/pattern.png)　40×40 · 13 色 · 710 粒
+- [Kobaryo · 紫色水手服 · 描边](library/finished/kobaryo-32-sailor-outline-glasses-v13/pattern.png)　32×32 · 14 色 · 486 粒
+- [Kobaryo · 经典扎染 · 描边](library/finished/kobaryo-32-classic-outline-glasses-v13/pattern.png)　32×32 · 13 色 · 488 粒
 
 ### 双人钥匙扣
 

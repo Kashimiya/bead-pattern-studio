@@ -130,6 +130,7 @@
     });
   }
   function statusLabel(r) {
+    if (r.published && r.feedback === "unreviewed") return "已发布";
     if (r.feedback === "example") return "工坊示例";
     if (r.feedback === "saved") return r.current ? "已暂存" : "曾暂存的版本";
     if (r.current) return r.feedback === "accepted" ? "已确认" : "待确认";
@@ -180,7 +181,7 @@
     const article=el("article","card");
     const art=el("button","art-button"); art.type="button"; art.setAttribute("aria-label","查看"+r.title+"详情");
     applyTheme(art,r); art.append(sprite(r)); art.addEventListener("click",()=>openArt(r.id));
-    if (r.current && r.feedback !== "accepted") art.append(el("span","status",statusLabel(r)));
+    if (r.current && r.feedback !== "accepted" && !r.published) art.append(el("span","status",statusLabel(r)));
     const content=el("div","card-content");
     const series=el("span","eyebrow",r.series+(r.current ? "" : "　·　V"+r.version));
     const header=el("h3"), title=el("button","card-title",r.title); title.type="button"; title.addEventListener("click",()=>openArt(r.id)); header.append(title);

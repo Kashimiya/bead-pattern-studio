@@ -116,6 +116,8 @@ def collect(root):
                             chart=chart.relative_to(root).as_posix(), order=order))
         if entry.get('approved_fallback'):
             records[-1]['approved_fallback'] = entry['approved_fallback']
+        if status == 'published' and feedback == 'unreviewed':
+            records[-1]['published'] = True
     for record in records:
         pid = record['id']
         record['current'] = record['current'] and pid not in referenced and record['version'] == latest[family(pid)]

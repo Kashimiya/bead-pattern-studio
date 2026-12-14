@@ -10,6 +10,8 @@ MARD 221 数字参考色值整理自 [HansBug/pindou-color-data](https://github.
 
 《抱被酣睡》、Kobaryo 换装、Doroc 与 Kobaryo 钥匙扣、USAO 与 Joe Fight 头像均为插图、角色或商品照片的拼豆改编。原始图片、人物形象与美术权利归各自权利人。HiTNEX 的歌曲使用指南仅涉及歌曲。
 
+Kobaryo 换装的紫色水手服参考 [SUPER KEY GENERATOR](https://hitnex.net/hnxcd003/) 封面，插画由 ﾒﾄ 绘制，设计署名窓壁九真好キ。扎染宽领上衣参考 [SUPER WORLD REBOOT](https://hitnex.net/hnxcd005/)，插画和设计均署名窓壁九真好キ，见 [Kobaryo 官网](https://kobaryo.com/)。另参考 [ragumagudayoo 的 Koba 插画](https://www.tumblr.com/ragumagudayoo/834211877571674112)与 [shazikeng 的同人组图](https://www.tumblr.com/shazikeng/803464271947317248)中眼镜与发梢的处理。图纸按拼豆格数重新设计，未附参考原图。
+
 《邪剑》里的Doroc 拼豆图纸参考了用户提供的五幅 MV 截图。官方视频由 HARDCORE TANO*C 发布，作曲为 DJ Myosuke，插画、平面设计和视频制作为 からめる。正面持剑款重新编排了人物姿势。角色形象、MV 画面以及以它们为基础的图纸保留相应权利人的权利。[官方 MV](https://www.youtube.com/watch?v=eM9A8ixRDlQ)
 
 《大香肠饱和器》依据 Dada Life 的 Sausage Fattener 插件形象制作，单体版取用怒脸香肠。名称、角色与插件美术的权利归相应权利人。[插件官网](https://dadalife.com/sausage-fattener/)
