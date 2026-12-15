@@ -39,14 +39,14 @@
 
 ### Kobaryo 换装
 
-[在线浏览](https://kashimiya.github.io/bead-pattern-studio/#series=Kobaryo+%E6%8D%A2%E8%A3%85) · [下载四张高清图纸及备豆清单](https://kashimiya.github.io/bead-pattern-studio/library/sets/kobaryo-v16/kobaryo-v16.zip) · [查看合拼用量](library/sets/kobaryo-v16/materials.png)
+[在线浏览](https://kashimiya.github.io/bead-pattern-studio/#series=Kobaryo+%E6%8D%A2%E8%A3%85) · [下载四张高清图纸及备豆清单](https://kashimiya.github.io/bead-pattern-studio/library/sets/kobaryo-v17/kobaryo-v17.zip) · [查看合拼用量](library/sets/kobaryo-v17/materials.png)
 
-![Kobaryo 两套衣装的正面拼豆图鉴](library/sets/kobaryo-v16/lookbook.png)
+![Kobaryo 两套衣装的正面拼豆图鉴](library/sets/kobaryo-v17/lookbook.png)
 
-- [Kobaryo · 紫色水手服 · 描边](library/finished/kobaryo-40-sailor-outline-glasses-v16/pattern.png)　40×40 · 14 色 · 694 粒
-- [Kobaryo · 经典扎染 · 描边](library/finished/kobaryo-40-classic-outline-glasses-v16/pattern.png)　40×40 · 13 色 · 690 粒
-- [Kobaryo · 紫色水手服 · 描边](library/finished/kobaryo-32-sailor-outline-glasses-v16/pattern.png)　32×32 · 14 色 · 490 粒
-- [Kobaryo · 经典扎染 · 描边](library/finished/kobaryo-32-classic-outline-glasses-v16/pattern.png)　32×32 · 13 色 · 492 粒
+- [Kobaryo · 紫色水手服 · 描边](library/finished/kobaryo-40-sailor-outline-glasses-v17/pattern.png)　40×40 · 14 色 · 702 粒
+- [Kobaryo · 经典扎染 · 描边](library/finished/kobaryo-40-classic-outline-glasses-v17/pattern.png)　40×40 · 13 色 · 690 粒
+- [Kobaryo · 紫色水手服 · 描边](library/finished/kobaryo-32-sailor-outline-glasses-v17/pattern.png)　32×32 · 14 色 · 496 粒
+- [Kobaryo · 经典扎染 · 描边](library/finished/kobaryo-32-classic-outline-glasses-v17/pattern.png)　32×32 · 13 色 · 496 粒
 
 ### 双人钥匙扣
 
