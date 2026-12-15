@@ -1160,8 +1160,8 @@
       "series": "DJMAX · Ladymade Star"
     },
     {
-      "id": "kobaryo-32-classic-outline-glasses-v17",
-      "title": "Kobaryo · 经典扎染 · 描边",
+      "id": "kobaryo-32-classic-outline-glasses-v19",
+      "title": "Kobaryo · 经典扎染 · 封面版",
       "n": 32,
       "palette": {
         "id": "mard-221-community",
@@ -1169,7 +1169,7 @@
       },
       "max_colors": 14,
       "colors_used": 13,
-      "total_beads": 496,
+      "total_beads": 498,
       "outline": "dark",
       "tags": [
         "Kobaryo",
@@ -1182,22 +1182,24 @@
         "狼尾",
         "紫发",
         "带描边",
-        "露肩"
+        "露肩",
+        "封面",
+        "B版",
+        "粉色泪痕"
       ],
       "mode": "text",
-      "matrix_sha256": "33ad06acac12271263a5aae158fb8ae16dce120f7f8159db6e8fbbed71832ba8",
-      "pattern": "library/finished/kobaryo-32-classic-outline-glasses-v17/pattern.json",
-      "chart": "library/finished/kobaryo-32-classic-outline-glasses-v17/pattern.png",
-      "preview": "library/finished/kobaryo-32-classic-outline-glasses-v17/preview.png",
-      "feedback": "unreviewed",
+      "matrix_sha256": "1f7293ad5e68bdf736a2ab6e1dd88d53485601bab70401db8e840b7a7134425d",
+      "pattern": "library/finished/kobaryo-32-classic-outline-glasses-v19/pattern.json",
+      "chart": "library/finished/kobaryo-32-classic-outline-glasses-v19/pattern.png",
+      "preview": "library/finished/kobaryo-32-classic-outline-glasses-v19/preview.png",
+      "feedback": "accepted",
       "series": "Kobaryo 换装",
-      "production_status": "published",
-      "selection_method": "studio_review",
-      "collection": "kobaryo-chibi-v17"
+      "accepted_local_date": "2026-12-15",
+      "collection": "kobaryo-chibi-v19"
     },
     {
-      "id": "kobaryo-32-sailor-outline-glasses-v17",
-      "title": "Kobaryo · 紫色水手服 · 描边",
+      "id": "kobaryo-32-sailor-outline-glasses-v19",
+      "title": "Kobaryo · 紫色水手服 · 封面版",
       "n": 32,
       "palette": {
         "id": "mard-221-community",
@@ -1218,22 +1220,24 @@
         "狼尾",
         "紫发",
         "带描边",
-        "水手领"
+        "水手领",
+        "封面",
+        "B版",
+        "粉色泪痕"
       ],
       "mode": "text",
-      "matrix_sha256": "7d10f35506d799587389f99682433e8ef1a5be01684a3494595e07c6b5cda430",
-      "pattern": "library/finished/kobaryo-32-sailor-outline-glasses-v17/pattern.json",
-      "chart": "library/finished/kobaryo-32-sailor-outline-glasses-v17/pattern.png",
-      "preview": "library/finished/kobaryo-32-sailor-outline-glasses-v17/preview.png",
-      "feedback": "unreviewed",
+      "matrix_sha256": "4a26613a949c584ce4358d8dfc80ba3b2f4746649d36d341bbbf2cb9a1917514",
+      "pattern": "library/finished/kobaryo-32-sailor-outline-glasses-v19/pattern.json",
+      "chart": "library/finished/kobaryo-32-sailor-outline-glasses-v19/pattern.png",
+      "preview": "library/finished/kobaryo-32-sailor-outline-glasses-v19/preview.png",
+      "feedback": "accepted",
       "series": "Kobaryo 换装",
-      "production_status": "published",
-      "selection_method": "studio_review",
-      "collection": "kobaryo-chibi-v17"
+      "accepted_local_date": "2026-12-15",
+      "collection": "kobaryo-chibi-v19"
     },
     {
-      "id": "kobaryo-40-classic-outline-glasses-v17",
-      "title": "Kobaryo · 经典扎染 · 描边",
+      "id": "kobaryo-40-classic-outline-glasses-v19",
+      "title": "Kobaryo · 经典扎染 · 封面版",
       "n": 40,
       "palette": {
         "id": "mard-221-community",
@@ -1241,7 +1245,7 @@
       },
       "max_colors": 14,
       "colors_used": 13,
-      "total_beads": 690,
+      "total_beads": 727,
       "outline": "dark",
       "tags": [
         "Kobaryo",
@@ -1254,22 +1258,24 @@
         "狼尾",
         "紫发",
         "带描边",
-        "露肩"
+        "露肩",
+        "封面",
+        "B版",
+        "粉色泪痕"
       ],
       "mode": "text",
-      "matrix_sha256": "8ac24803455308b2e12e4159c4047254b00a02e52558aa9bd6cb15168fef7730",
-      "pattern": "library/finished/kobaryo-40-classic-outline-glasses-v17/pattern.json",
-      "chart": "library/finished/kobaryo-40-classic-outline-glasses-v17/pattern.png",
-      "preview": "library/finished/kobaryo-40-classic-outline-glasses-v17/preview.png",
-      "feedback": "unreviewed",
+      "matrix_sha256": "6c9717db5a239c4b7ab3ce8dcb03b47529b48a96fc822c8d7129d03e79059082",
+      "pattern": "library/finished/kobaryo-40-classic-outline-glasses-v19/pattern.json",
+      "chart": "library/finished/kobaryo-40-classic-outline-glasses-v19/pattern.png",
+      "preview": "library/finished/kobaryo-40-classic-outline-glasses-v19/preview.png",
+      "feedback": "accepted",
       "series": "Kobaryo 换装",
-      "production_status": "published",
-      "selection_method": "studio_review",
-      "collection": "kobaryo-chibi-v17"
+      "accepted_local_date": "2026-12-15",
+      "collection": "kobaryo-chibi-v19"
     },
     {
-      "id": "kobaryo-40-sailor-outline-glasses-v17",
-      "title": "Kobaryo · 紫色水手服 · 描边",
+      "id": "kobaryo-40-sailor-outline-glasses-v19",
+      "title": "Kobaryo · 紫色水手服 · 封面版",
       "n": 40,
       "palette": {
         "id": "mard-221-community",
@@ -1277,7 +1283,7 @@
       },
       "max_colors": 14,
       "colors_used": 14,
-      "total_beads": 702,
+      "total_beads": 732,
       "outline": "dark",
       "tags": [
         "Kobaryo",
@@ -1290,18 +1296,20 @@
         "狼尾",
         "紫发",
         "带描边",
-        "水手领"
+        "水手领",
+        "封面",
+        "B版",
+        "粉色泪痕"
       ],
       "mode": "text",
-      "matrix_sha256": "048b49122ca1b38473258f1c78ee90b164fa6d8aacf61b68b12822617cb2dd28",
-      "pattern": "library/finished/kobaryo-40-sailor-outline-glasses-v17/pattern.json",
-      "chart": "library/finished/kobaryo-40-sailor-outline-glasses-v17/pattern.png",
-      "preview": "library/finished/kobaryo-40-sailor-outline-glasses-v17/preview.png",
-      "feedback": "unreviewed",
+      "matrix_sha256": "c33b0dc39d9d97aa193169177336b10968e9f307faa279dc74650e7a2b75f9b9",
+      "pattern": "library/finished/kobaryo-40-sailor-outline-glasses-v19/pattern.json",
+      "chart": "library/finished/kobaryo-40-sailor-outline-glasses-v19/pattern.png",
+      "preview": "library/finished/kobaryo-40-sailor-outline-glasses-v19/preview.png",
+      "feedback": "accepted",
       "series": "Kobaryo 换装",
-      "production_status": "published",
-      "selection_method": "studio_review",
-      "collection": "kobaryo-chibi-v17"
+      "accepted_local_date": "2026-12-15",
+      "collection": "kobaryo-chibi-v19"
     },
     {
       "id": "djmax-nightmare-diein-front-40-v4",
