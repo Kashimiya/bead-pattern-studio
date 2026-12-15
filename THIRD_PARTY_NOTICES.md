@@ -23,3 +23,5 @@ DJMAX 光标人物系列取自用户提供的 13 套光标。角色与光标美�
 DJMAX《thinking!》图纸参考了 Parang 的歌曲 MV 和用户提供的六张截图。原画署名 LUXEL，动效署名 MoDEKU。角色与原作美术权利归相应权利人，这组拼豆改编不适用仓库代码的 MIT 许可。[观看该 MV](https://www.bilibili.com/video/BV1baNdzqEsB/)
 
 DJMAX《Ladymade Star》四款图纸参考 ESTi 的[歌曲 MV](https://www.bilibili.com/video/BV1ijtD6rENX/)及封面。所有第三方角色及美术相关改编均不适用代码的 MIT 许可。
+
+DJMAX《Nightmare》的两款 Diein 正面站姿图纸改编自[歌曲 MV](https://www.bilibili.com/video/BV1C24y1x7fV/)。作曲 M2U，影像制作 Nox。角色及原作美术的权利归 NEOWIZ 等相应权利人，拼豆改编不适用仓库代码的 MIT 许可。

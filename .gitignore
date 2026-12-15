@@ -51,3 +51,8 @@ comparison.*
 !/library/sets/kobaryo-v17/lookbook.png
 !/library/sets/kobaryo-v17/materials.png
 !/library/sets/kobaryo-v17/kobaryo-v17.zip
+!/library/sets/djmax-nightmare-v4/
+/library/sets/djmax-nightmare-v4/*
+!/library/sets/djmax-nightmare-v4/lookbook.png
+!/library/sets/djmax-nightmare-v4/materials.png
+!/library/sets/djmax-nightmare-v4/djmax-nightmare-v4.zip

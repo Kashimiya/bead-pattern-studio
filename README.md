@@ -6,7 +6,16 @@
 
 ## 图纸目录
 
-共 39 款定稿和 1 款工坊示例。点下方作品名可直接查看图纸。每张图的格内标有色号，五格一条粗线。空格不放豆，白色 H2 计入用量。打印前请核对底板钉距。
+共 41 款定稿和 1 款工坊示例。点下方作品名可直接查看图纸。每张图的格内标有色号，五格一条粗线。空格不放豆，白色 H2 计入用量。打印前请核对底板钉距。
+
+### DJMAX · Nightmare
+
+[在线浏览](https://kashimiya.github.io/bead-pattern-studio/#series=DJMAX+%C2%B7+Nightmare) · [下载两张高清图纸及备豆清单](https://kashimiya.github.io/bead-pattern-studio/library/sets/djmax-nightmare-v4/djmax-nightmare-v4.zip) · [查看合拼用量](library/sets/djmax-nightmare-v4/materials.png)
+
+![《Nightmare》Diein 正面站姿，左为 40 格，右为 52 格](library/sets/djmax-nightmare-v4/lookbook.png)
+
+- [Diein · 正面站姿 · 40 格](library/finished/djmax-nightmare-diein-front-40-v4/pattern.png)　40×40 · 13 色 · 1,064 粒
+- [Diein · 正面站姿 · 52 格](library/finished/djmax-nightmare-diein-front-52-v4/pattern.png)　52×52 · 17 色 · 1,828 粒
 
 ### DJMAX · Ladymade Star
 
