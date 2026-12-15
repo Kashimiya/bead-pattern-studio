@@ -102,6 +102,8 @@ def collect(root):
             raise ValueError(f'图纸与索引用豆数量不一致：{pid}')
         title = re.sub(r'^《[^》]+》\s*·\s*', '', entry['title'])
         title = re.sub(r'\s*·\s*第[一二三四五六七八九十百0-9]+版$', '', title)
+        # The card, detail view and download filename already include the grid size.
+        title = re.sub(rf'\s+{entry["n"]}\s*格$', '', title)
         date = entry.get('saved_local_date') or entry.get('accepted_local_date') or pattern.get('brief', {}).get('created_local_date') or pattern.get('created_local_date', '')
         feedback = 'example' if entry.get('example') else entry.get('feedback', 'unreviewed')
         status = entry.get('production_status') or pattern.get('production_status')
