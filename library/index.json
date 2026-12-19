@@ -1394,6 +1394,110 @@
       "series": "DJMAX · Nightmare",
       "accepted_local_date": "2026-12-15",
       "collection": "djmax-nightmare-v4"
+    },
+    {
+      "id": "sewerslvt-bandages-front-40-v4",
+      "title": "Sewerslvt   01    /    散发绷带 · 正面站姿",
+      "n": 40,
+      "palette": {
+        "id": "mard-221-community",
+        "version": "1.0.0"
+      },
+      "max_colors": 18,
+      "colors_used": 14,
+      "total_beads": 1073,
+      "outline": "dark",
+      "tags": [
+        "Sewerslvt",
+        "Jvnko",
+        "紫发",
+        "白花",
+        "散发绷带",
+        "40格",
+        "正面",
+        "散发",
+        "垂臂站姿"
+      ],
+      "mode": "text",
+      "matrix_sha256": "c9b295e553de49d3552ae22a7d786475391f37d5c8e9f54edddae199c820f3dc",
+      "pattern": "library/finished/sewerslvt-bandages-front-40-v4/pattern.json",
+      "chart": "library/finished/sewerslvt-bandages-front-40-v4/pattern.png",
+      "preview": "library/finished/sewerslvt-bandages-front-40-v4/preview.png",
+      "feedback": "accepted",
+      "series": "Sewerslvt",
+      "accepted_local_date": "2026-12-18",
+      "collection": "sewerslvt-40"
+    },
+    {
+      "id": "sewerslvt-qipao-front-40-v7a",
+      "title": "Sewerslvt   02    /    紫绣旗袍   A · 回望",
+      "n": 40,
+      "palette": {
+        "id": "mard-221-community",
+        "version": "1.0.0"
+      },
+      "max_colors": 18,
+      "colors_used": 16,
+      "total_beads": 746,
+      "outline": "dark",
+      "tags": [
+        "Sewerslvt",
+        "Jvnko",
+        "紫发",
+        "白花",
+        "微侧站姿",
+        "紫绣旗袍",
+        "40格",
+        "回望",
+        "旗袍",
+        "紫色旗袍",
+        "短马尾"
+      ],
+      "mode": "revision",
+      "matrix_sha256": "59e5dd730a0f8ef76867de5b290efff390750a1a565e982618d13dcbb2de0801",
+      "pattern": "library/finished/sewerslvt-qipao-front-40-v7a/pattern.json",
+      "chart": "library/finished/sewerslvt-qipao-front-40-v7a/pattern.png",
+      "preview": "library/finished/sewerslvt-qipao-front-40-v7a/preview.png",
+      "feedback": "accepted",
+      "series": "Sewerslvt",
+      "collection": "sewerslvt-40",
+      "accepted_local_date": "2026-12-19"
+    },
+    {
+      "id": "sewerslvt-porcelain-front-40-v6",
+      "title": "Sewerslvt   03    /    青花旗袍   A · 回望",
+      "n": 40,
+      "palette": {
+        "id": "mard-221-community",
+        "version": "1.0.0"
+      },
+      "max_colors": 18,
+      "colors_used": 17,
+      "total_beads": 746,
+      "outline": "dark",
+      "tags": [
+        "Sewerslvt",
+        "Jvnko",
+        "白色旗袍",
+        "青花旗袍",
+        "回望",
+        "短马尾",
+        "紫发",
+        "白花",
+        "微侧站姿",
+        "40格",
+        "旗袍",
+        "白底青花"
+      ],
+      "mode": "revision",
+      "matrix_sha256": "2668300dd4a66698351c46bcbee1f2330a524a6ac9da58cecc925c9592c0619f",
+      "pattern": "library/finished/sewerslvt-porcelain-front-40-v6/pattern.json",
+      "chart": "library/finished/sewerslvt-porcelain-front-40-v6/pattern.png",
+      "preview": "library/finished/sewerslvt-porcelain-front-40-v6/preview.png",
+      "feedback": "accepted",
+      "series": "Sewerslvt",
+      "collection": "sewerslvt-40",
+      "accepted_local_date": "2026-12-19"
     }
   ]
 }

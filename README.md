@@ -6,7 +6,17 @@
 
 ## 图纸目录
 
-共 41 款定稿和 1 款工坊示例。点下方作品名可直接查看图纸。每张图的格内标有色号，五格一条粗线。空格不放豆，白色 H2 计入用量。打印前请核对底板钉距。
+共 44 款定稿和 1 款工坊示例。点下方作品名可直接查看图纸。每张图的格内标有色号，五格一条粗线。空格不放豆，白色 H2 计入用量。打印前请核对底板钉距。
+
+### Sewerslvt
+
+[在线浏览](https://kashimiya.github.io/bead-pattern-studio/#series=Sewerslvt) · [下载三张高清图纸及备豆清单](https://kashimiya.github.io/bead-pattern-studio/library/sets/sewerslvt-40/sewerslvt-40.zip) · [查看合拼用量](library/sets/sewerslvt-40/materials.png)
+
+![Jvnko 40 格拼豆三款，从左到右为散发绷带、紫绣旗袍、青花旗袍](library/sets/sewerslvt-40/lookbook.png)
+
+- [Jvnko · 散发绷带 · 正面站姿](library/finished/sewerslvt-bandages-front-40-v4/pattern.png)　40×40 · 14 色 · 1,073 粒
+- [Jvnko · 紫绣旗袍 · 回望](library/finished/sewerslvt-qipao-front-40-v7a/pattern.png)　40×40 · 16 色 · 746 粒
+- [Jvnko · 青花旗袍 · 回望](library/finished/sewerslvt-porcelain-front-40-v6/pattern.png)　40×40 · 17 色 · 746 粒
 
 ### DJMAX · Nightmare
 

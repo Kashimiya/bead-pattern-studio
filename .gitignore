@@ -43,7 +43,7 @@ comparison.*
 !/library/finished/*/preview.png
 /library/finished/*draft*/
 
-# Public set sheets and the finished Kobaryo download
+# Public set sheets and downloads
 !/library/sets/
 /library/sets/*
 !/library/sets/kobaryo-v19/
@@ -56,3 +56,8 @@ comparison.*
 !/library/sets/djmax-nightmare-v4/lookbook.png
 !/library/sets/djmax-nightmare-v4/materials.png
 !/library/sets/djmax-nightmare-v4/djmax-nightmare-v4.zip
+!/library/sets/sewerslvt-40/
+/library/sets/sewerslvt-40/*
+!/library/sets/sewerslvt-40/lookbook.png
+!/library/sets/sewerslvt-40/materials.png
+!/library/sets/sewerslvt-40/sewerslvt-40.zip
